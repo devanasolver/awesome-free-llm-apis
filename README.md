@@ -42,6 +42,7 @@ Do not mistake these for free tiers - they expire or require payment up front.
 | Provider | Offer | Catch | Source |
 | --- | --- | --- | --- |
 | **Cerebras** | $5 free credits | Requires a verified payment method; credits expire 30 days after grant; access pauses when exhausted. Cerebras explicitly states it has no permanently free tier. | [cerebras.ai/pricing](https://www.cerebras.ai/pricing) · [Rate limits FAQ](https://inference-docs.cerebras.ai/support/rate-limits) |
+| **Qora API** (relay/reseller) | $5 trial credit, on request only (email support@qoraapi.com or DM @QoraAPI on X). | Not added automatically; resells other vendors' models (GPT, Claude, Gemini, Grok, DeepSeek), not a first-party provider; pay-as-you-go afterwards with a $50 minimum top-up. | [qoraapi.com/docs](https://qoraapi.com/docs#how-do-i-get-the-5-trial-credit) |
 | **Together AI** | None | No free trial; platform access requires a minimum $5-$15 prepaid credit purchase. | [docs.together.ai](https://docs.together.ai/docs/billing-credits) |
 | **xAI (Grok)** | None for the API | Playground is free to test; API usage is billed per token from $0 cumulative spend (Tier 0). | [x.ai/api](https://x.ai/api) · [docs.x.ai rate limits](https://docs.x.ai/developers/rate-limits) |
 | **DeepInfra** | None | Pay-as-you-go only. | [deepinfra.com/pricing](https://deepinfra.com/pricing) |
